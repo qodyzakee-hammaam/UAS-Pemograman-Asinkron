@@ -1,0 +1,50 @@
+[
+  {
+    "komoditas": "cabai",
+    "termurah": {
+      "pasar": "Pasar Blimbing",
+      "harga": 50000
+    },
+    "waktu": "2026-12-29T16:09:00.159Z"
+  },
+  {
+    "komoditas": "cabai",
+    "termurah": {
+      "pasar": "Pasar Besar",
+      "harga": 62000
+    },
+    "waktu": "2026-12-29T16:08:45.790Z"
+  },
+  {
+    "komoditas": "cabai",
+    "termurah": {
+      "pasar": "Pasar Blimbing",
+      "harga": 15000
+    },
+    "waktu": "2026-12-29T16:08:21.234Z"
+  },
+  {
+    "komoditas": "cabai",
+    "termurah": {
+      "pasar": "Pasar Blimbing",
+      "harga": 59000
+    },
+    "waktu": "2026-12-29T16:07:33.711Z"
+  },
+  {
+    "komoditas": "telur",
+    "termurah": {
+      "pasar": "Pasar Dinoyo",
+      "harga": 28500
+    },
+    "waktu": "2026-12-29T16:07:14.123Z"
+  },
+  {
+    "komoditas": "beras",
+    "termurah": {
+      "pasar": "Pasar Dinoyo",
+      "harga": 14200
+    },
+    "waktu": "2026-12-29T16:06:50.592Z"
+  }
+]

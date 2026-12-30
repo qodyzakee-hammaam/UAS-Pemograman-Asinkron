@@ -1,0 +1,17 @@
+{
+  "Pasar Besar": {
+    "beras": 14500,
+    "cabai": 62000,
+    "telur": 29000
+  },
+  "Pasar Dinoyo": {
+    "beras": 14200,
+    "cabai": 65000,
+    "telur": 28500
+  },
+  "Pasar Blimbing": {
+    "beras": 14800,
+    "cabai": 50000,
+    "telur": 29500
+  }
+}
